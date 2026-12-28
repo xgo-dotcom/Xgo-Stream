@@ -33,9 +33,12 @@ Works offline · Preview only until approved
   **https://** page (or localhost); a sandboxed file preview can block
   it — open the live https link in a browser. The preview is never
   broadcast, recorded or uploaded; without a camera the simulated
-  preview still works. All icon rows scroll with the mouse wheel — left rail vertically,
-  tabs/category chips/player controls horizontally — plus swipe and ▲/▼ on the rail;
-  every icon opens its own separate page.
+  preview still works. Section icons live in a fixed **bottom horizontal
+  scroll wheel** (no left rail, content full width, bottom padding so
+  nothing hides behind the bar): mouse wheel converts to horizontal
+  scroll, plus swipe and ◀/▶ arrows; the active icon is highlighted and
+  scrolls into view, and every icon opens its own separate page. Tabs,
+  category chips and player controls also scroll horizontally.
 - **Official Twitch links** — twitch.tv, directory, creator dashboard,
   help, and the moelzy101 channel link to check, with copy-link fallback.
 
@@ -54,7 +57,7 @@ not photographs or real broadcasts. `icon.webp` (256×256) is embedded in `index
 
 Ask-first / PR-only / moelzy merges. © 2026 Joel Garland / Xgo — All
 Rights Reserved.
-- **Categorized icon scroll wheel** — left rail icons are grouped under Watch, Discover, Chat & Create, Your Space and Support headings; scroll with wheel/swipe/▲▼, every icon opens its own separate page.
+- **Categorized bottom icon scroll wheel** — bottom-bar icons are grouped inline under Watch, Discover, Chat & Create, Your Space and Support labels; scroll with mouse wheel (converted to horizontal), swipe or ◀/▶, active icon highlighted and scrolled into view, every icon opens its own separate page.
 
 
 ## PC, phone and PlayStation browser
