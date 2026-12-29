@@ -5,7 +5,7 @@ Clips tabs, category chips, fictional channels, a simulated animated
 player, simulated chat, clips, browse/search, a Go Live practise studio
 and a 2026 Recap of your demo activity.
 
-**Suggested price: US$19** · By Joel Garland · Single-file `index.html` ·
+**Subscription: A$20/month · By Joel Garland · Single-file `index.html` ·
 Works offline · Preview only until approved
 
 ## What's inside
@@ -63,3 +63,12 @@ Rights Reserved.
 ## PC, phone and PlayStation browser
 
 Xgo Stream is responsive for phone, PC and TV/PlayStation browsers. Use touch/mouse, keyboard arrows + Enter, or a controller where the browser exposes the Gamepad API: D-pad/left stick moves the gold focus, Cross/A selects, Circle/B goes back/closes, L1/R1 changes section, L2/R2 scrolls. Some PlayStation browsers send D-pad input as arrow keys instead of Gamepad API events; arrow-key navigation covers that. Camera still needs HTTPS and browser permission, and may not be available in a PlayStation browser.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+

@@ -38,7 +38,14 @@ body.psBrowser .deviceBar{font-size:16px;padding:10px 16px}
 <div class="hwrap"><span class="badge demo">● DEMO PLATFORM</span> <span class="badge">SIMULATED</span>
 <h1>XGO STREAM</h1><p class="sub"><b>Following · Live · Clips</b> — a streaming platform demo with fictional channels, a simulated player and chat, categories, clips and a Go Live studio.</p>
 <p class="note"><b>Honest demo:</b> no real streams, no real people and <b>no fake live viewer counts</b>. Real streaming needs a server, accounts, moderation and bandwidth. Official Twitch links are inside.</p>
-<p class="cap">Hero, icon and realistic stream thumbnails/scenes: AI-generated illustrations — not photographs or real broadcasts. Not affiliated with Twitch.</p></div></header>
+<p class="cap">Hero, icon and realistic stream thumbnails/scenes: AI-generated illustrations — not photographs or real broadcasts. Not affiliated with Twitch.</p></div><section id="xgo-subscribe" aria-label="Subscribe with Stripe or PayPal" style="max-width:960px;margin:14px auto;padding:14px 16px;border:1px solid rgba(255,201,71,.55);border-radius:16px;background:rgba(10,22,40,.88);color:#eef6ff;text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box">💳 Subscribe with Stripe — A$20/month</a>
+<button type="button" disabled aria-disabled="true" data-xgo-payment-provider="paypal" title="PayPal subscription checkout is being set up" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#ffc439;color:#111;font-weight:800;cursor:not-allowed;opacity:.75">🅿️ Subscribe with PayPal — A$20/month</button>
+</div>
+<p style="margin:10px 0 0;font-size:13px;line-height:1.45;color:#cfe3ff">Subscription only — software package + app included in the A$20/month subscription. Stripe checkout is live — tap Subscribe with Stripe to pay safely on Stripe. PayPal checkout is still being set up, so that button is not live yet and takes no payment. Pay only on Stripe checkout (or PayPal once live) — never by bank transfer, gift card or code — and cancel any time with Stripe or PayPal. No card details are entered in this app.</p>
+</section>
+</header>
 
 <div class="tabs" role="tablist"><button data-tab="following">Following</button><button data-tab="live" class="active">Live</button><button data-tab="clips">Clips</button><button class="recap" data-tab="recap">↗ 2026 Recap</button></div>
 <div class="chips" id="chips"></div>
@@ -97,7 +104,7 @@ body.psBrowser .deviceBar{font-size:16px;padding:10px 16px}
 <div class="card" style="margin-top:14px"><h3>Honest limits</h3><ul><li>All channels, people, chat and clips here are fictional/simulated.</li><li>No real video is streamed, uploaded or received. The optional camera preview stays on your device and is never recorded or sent.</li><li>🔊 <b>Sound:</b> tap <b>Sound off / Sound on</b> in the player controls to mute or unmute, and use the volume slider. Stream music is <b>synthesized live in your browser</b> with WebAudio — a different demo loop per category, no audio files and nothing streamed. It starts muted until you tap, pauses with the player, and stops when you leave the Live page. Your choice and volume save on this device.</li><li>No accounts, subs, gifts, payments or viewer counts.</li><li>A real platform needs servers, moderation, copyright systems, age/safety rules and legal terms.</li><li>Follow the real platform's rules and Australian law when streaming.</li></ul>
 <h3>Safety quiz</h3><div id="quiz"></div><button class="btn" id="grade">Check answers</button> <span id="quizScore"></span></div></section>
 
-<footer>Xgo Stream v1000.0 · US$19 · By Joel Garland · Ask-first / PR-only / moelzy merges · © 2026 Joel Garland / Xgo — All Rights Reserved.</footer>
+<footer>Xgo Stream v1000.0 · A$20/month · By Joel Garland · Ask-first / PR-only / moelzy merges · © 2026 Joel Garland / Xgo — All Rights Reserved.</footer>
 </main>
 <nav class="bottomBar" aria-label="Xgo Stream sections" id="bottomBar"><button class="barScroll" id="barLeft" aria-label="Scroll icon buttons left">◀</button><div id="barButtons" aria-label="Scrollable section icons"></div><button class="barScroll" id="barRight" aria-label="Scroll icon buttons right">▶</button></nav>
 <script>

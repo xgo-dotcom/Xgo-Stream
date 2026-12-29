@@ -3,7 +3,7 @@ const dir=__dirname,html=fs.readFileSync(path.join(dir,'index.html'),'utf8');
 let pass=0;function t(name,fn){try{fn();pass++;console.log('ok -',name)}catch(e){console.error('FAIL -',name,e.message);process.exitCode=1}}
 const files=fs.readdirSync(dir).sort();
 t('exactly 9 files',()=>assert.deepStrictEqual(files,['BRANCH-PROTECTION.md','CODEOWNERS','CODE_OF_CONDUCT.md','CONTRIBUTING.md','LICENSE','README.md','icon.webp','index.html','test.js']));
-t('title/version/price/author',()=>{for(const s of ['Xgo Stream v1000.0','US$19','By Joel Garland','All Rights Reserved'])assert(html.includes(s),s)});
+t('title/version/price/author',()=>{for(const s of ['Xgo Stream v1000.0','A$20/month','By Joel Garland','All Rights Reserved'])assert(html.includes(s),s)});
 t('style spec',()=>{for(const s of ['15.5px','font-size:15px','prefers-reduced-motion','class="bottomBar"','watermark','How it works — picture guide'])assert(html.includes(s),s)});
 // extract pure logic
 const script=html.match(/<script>([\s\S]*)<\/script>/)[1];
